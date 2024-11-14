@@ -4,7 +4,8 @@ To DO
 # 1st Rule of SPIKEGLX: you never update SPIKEGLX mid-experiment!!!!!
 ## only when no animals are implanted.
 
-If you do encouter problems: report them to the devs on the slack channel:  https://app.slack.com/workspace-signin?redir=%2Fgantry%2Fauth%3Fapp%3Dclient%26lc%3D1731577317%26return_to%3D%252Fclient%252FT93QUDDCM%26teams%3D
+If you do encouter problems: report them to the devs on the slack channel: 
+https://app.slack.com/workspace-signin?redir=%2Fgantry%2Fauth%3Fapp%3Dclient%26lc%3D1731577317%26return_to%3D%252Fclient%252FT93QUDDCM%26teams%3D
 tag Bill Karsh or Jennifer Colonell
 
 # 2nd rule of SPIKEGLX: 
