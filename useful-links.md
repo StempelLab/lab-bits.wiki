@@ -1,11 +1,14 @@
-anything to do with Neuropixels: https://github.com/Julie-Fabre/awesome_neuropixels
+## Chronic Ephys:
 
-brainglobe, for histology alignment: https://github.com/brainglobe
+-anything to do with Neuropixels: https://github.com/Julie-Fabre/awesome_neuropixels
 
-Pinpoint: trajectory planning: https://github.com/VirtualBrainLab/Pinpoint
+-brainglobe, for histology alignment: https://github.com/brainglobe
 
-spikeinterface: https://github.com/SpikeInterface
+-Pinpoint: trajectory planning: https://github.com/VirtualBrainLab/Pinpoint
 
-3D cap for capped probes: https://github.com/spkware/chronic_holder
-3D cap for non-capped probes: https://github.com/Coen-Lab/chronic-neuropixels
+-spikeinterface: https://github.com/SpikeInterface
+
+-3D cap for capped probes: https://github.com/spkware/chronic_holder
+
+-3D cap for non-capped probes: https://github.com/Coen-Lab/chronic-neuropixels
 
