@@ -13,3 +13,6 @@ tag Bill Karsh or Jennifer Colonell
 # 2nd rule of SPIKEGLX: 
 ## when you use a headstage for the first time: run a calibration recording.
 calibrate it for 20-30 minutes. if you forgot to do so. you can resample the recording post-hoc via ## spikeglx. but that doesn't always work - especially for very long recordings. which are exactly the ones you need a calibrated head stage for
+
+
+download the latest versions: https://billkarsh.github.io/SpikeGLX/
