@@ -16,7 +16,7 @@ MP4 file extension: “Always use MP4”
 
 ## make a profile with the following settings:
 
-###“summary”:
+### “summary”:
 
 tick: Web optimized. 
 
@@ -24,7 +24,7 @@ untick: align A/V start
 
 tick: passthrough metadata
 
-###“dimensions”
+### “dimensions”
 
 orientation and cropping:
 
@@ -38,7 +38,7 @@ resolution limit: None
 
 Anamorphic: None. you can also specify a custom resolution to down sample the video
 
-###“filters”:
+### “filters”:
 
 turn off everything except:
 
@@ -46,7 +46,7 @@ turn off everything except:
 
 Sharpen: LapSharp→preset strong
 
-###“Video”
+### “Video”
 
 Video Encoder: H.264(NVENC) OR H.265(NVENC)
 
@@ -56,10 +56,10 @@ constant quality CQ: 20-23
 
 Encoder Preset: slow-slowest
 
-###“Audio”:
+### “Audio”:
 
 clear: remove all audio
 
-###“Subtitles”:
+### “Subtitles”:
 
 clear
