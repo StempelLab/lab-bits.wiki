@@ -1,5 +1,5 @@
 ## Chronic Ephys:
-
+- SPIKEGLX: https://billkarsh.github.io/SpikeGLX/
 -anything to do with Neuropixels: https://github.com/Julie-Fabre/awesome_neuropixels
 
 -brainglobe, for histology alignment: https://github.com/brainglobe
