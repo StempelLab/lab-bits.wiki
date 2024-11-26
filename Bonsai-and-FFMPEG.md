@@ -47,7 +47,7 @@ dropped frames can be caused by two major issues:
 to monitor writing to disk just look in the bonsai console. if writing speed drops below 1.0 for long → you are losing frames, or your RAM is filling up and not keeping up with writing to disk (use an SSD, and have enough storage space
 use these settings:
     
-@# FFMPEG settings
+### FFMPEG settings
 
 **PytlonCapture:** 
 
