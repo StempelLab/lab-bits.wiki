@@ -2,6 +2,27 @@
 - sometimes the USB controllers in the PC get f**ed up.
     - disconnect the USB cable and connect to another port. repeat until it's detected
 
+
+## **PytlonCaptureframes:**
+
+Grab strategy: OneByOne
+
+ParameterFile: PATH\TO\YOUR.pfs file
+
+for example: D:\bonsai\acA2040-90umNIR_25080765.pfs
+
+SerialNumber: choose from a dropdown list
+
+**VideoWriter:**
+
+Filename: automatically genereated
+
+framerate: 50
+
+OutputArguments: 
+
+-c:v h264_nvenc -b:v 20M -maxrate:v 20M -bufsize:v 5M -profile:v main -rc 23  -preset medium -an -gpu 0
+
 ## **Dropped frames:**
 
 dropped frames can be caused by two major issues:
