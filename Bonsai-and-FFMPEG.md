@@ -1,4 +1,4 @@
-## cameras not detected
+## Cameras not detected
 - sometimes the USB controllers in the PC get f**ed up.
     - disconnect the USB cable and connect to another port. repeat until it's detected
 
