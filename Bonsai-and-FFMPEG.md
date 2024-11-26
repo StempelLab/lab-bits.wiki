@@ -37,7 +37,7 @@ dropped frames can be caused by two major issues:
         if GrabResultSucceeded is False and GrabResultSkippedimageCount is rising we are losing frames and can see when this occured.
         
 
-**FFMPEG**
+   **FFMPEG**
 
 [https://www.notion.so/FFMPEG-settings-13d9ce9c5eea8006a471cf16629d8573?pvs=25](https://www.notion.so/FFMPEG-settings-13d9ce9c5eea8006a471cf16629d8573?pvs=21)
 
