@@ -2,10 +2,11 @@ To DO
 
 
 # 1st Rule of SPIKEGLX: you never update SPIKEGLX mid-experiment!!!!!
-## only when no animals are implanted.
+### only when no animals are implanted.
 
-# 2nd rule of SPIKEGLX: 
-## when you use a headstage for the first time: run a calibration recording.
+# 2nd rule of SPIKEGLX: you never update SPIKEGLX mid-experiment!!!!!
+
+### when you use a headstage for the first time: run a calibration recording.
 calibrate it for 20-30 minutes. if you forgot to do so. you can resample the recording post-hoc via ## spikeglx. but that doesn't always work - especially for very long recordings. which are exactly the ones you need a calibrated head stage for
 
 
