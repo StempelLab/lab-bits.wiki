@@ -64,7 +64,7 @@ set LOCALARGS=-supercat=  followed by the recordings in order {folder1,catgt_rec
 
 example:
 
-set LOCALARGS=-supercat={A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241202_0_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241203_0_g0}
+set LOCALARGS=-supercat={folder1,catgt_rec1}{folder2,catgt_rec2}{folder3,catgt_rec3}
 -prb_fld -zerofillmax=0 ^
 -out_prb_fld ^
 -ap -lf -ni -prb=0 ^
