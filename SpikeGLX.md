@@ -60,15 +60,21 @@ you can run several recordings from the same file by repeating the above command
 
 ## supercat concatanations:
 replace the set LOCALARGS line with:
-set LOCALARGS=-supercat=  followed by the recordings in order {folder1,catgt_rec1}{folder2,catgt_rec2}{folder3,catgt_rec3}
+set LOCALARGS=-supercat=  followed by the recordings in order in one line: {folder1,catgt_rec1}{folder2,catgt_rec2}{folder3,catgt_rec3}
 
 example:
 
-set LOCALARGS=-supercat={folder1,catgt_rec1}{folder2,catgt_rec2}{folder3,catgt_rec3}
+set LOCALARGS=-supercat={folder1,catgt_rec1}{folder2,catgt_rec2}
+
 -prb_fld -zerofillmax=0 ^
+
 -out_prb_fld ^
+
 -ap -lf -ni -prb=0 ^
+
 -dest=A:\project_hierarchy\data\np2\afm17365\supercat\concat
+
 if [%1]==[] (set ARGS=%LOCALARGS%) else (set ARGS=%*)
+
 %~dp0CatGT %ARGS%
 
