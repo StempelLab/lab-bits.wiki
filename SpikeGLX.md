@@ -78,3 +78,18 @@ if [%1]==[] (set ARGS=%LOCALARGS%) else (set ARGS=%*)
 
 %~dp0CatGT %ARGS%
 
+
+### separating recording times:
+in resulting g# folder, you now have:
+fyi.txt: a run parameters file
+offsets.txt: a file with
+smp_imap0:	AP number of samples for each recording
+smp_imlf0:	LF number of samples for each recording
+smp_nidq:	NIDQ number of samples for each recording
+sec_imap0:	AP duration in seconds for each recording
+sec_imlf0:	LF duration in seconds for each recording
+sec_nidq:	NIDQ duration in seconds for each recording
+srate_imap0:	AP sampling rates for each recording
+srate_imlf0:	LF sampling rates for each recording
+srate_nidq:	NIDQ sampling rates for each recording
+
