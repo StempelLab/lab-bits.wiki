@@ -21,7 +21,7 @@ tag Bill Karsh or Jennifer Colonell
 
 
 
-#catGT
+# catGT - preprocessing
 download latest version from https://billkarsh.github.io/SpikeGLX/#catgt
 edit the runit.bat file:
 
@@ -42,5 +42,33 @@ set LOCALARGS=-dir=Z:\project_hierarchy\data\np2\afm17313\241017\trial1\ephys\ra
 
 if [%1]==[] (set ARGS=%LOCALARGS%) else (set ARGS=%*)
 
+%~dp0CatGT %ARGS%
+
+you can now run the runit.bat file
+
+
+## it could be that MPI IT management blocks catGT because it's an .exe file.
+in that case:
+open a command line (type in cmd in search bar) as administrator using your super user credentials.
+type: net use A: \\gpfs.corp.brain.mpg.de\stem\data
+type in your regular user name with MPIBR prefix: e.g. MPIBR\weisss
+type in your password: ######
+
+now cd into the catgt directory and run the .bat file
+
+you can run several recordings from the same file by repeating the above commands.
+
+## supercat concatanations:
+replace the set LOCALARGS line with:
+set LOCALARGS=-supercat=  followed by the recordings in order {folder1,catgt_rec1}{folder2,catgt_rec2}{folder3,catgt_rec3}
+
+example:
+
+set LOCALARGS=-supercat={A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241202_0_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241203_0_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241203_1_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241205_0_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241206_0_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241209_0_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241210_0_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241210_1_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241211_0_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241212_0_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241213_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241213_1_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241215_0_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241216_0_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241219_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241219_1_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241220_0_g0} ^
+-prb_fld -zerofillmax=0 ^
+-out_prb_fld ^
+-ap -lf -ni -prb=0 ^
+-dest=A:\project_hierarchy\data\np2\afm17365\supercat\concat
+if [%1]==[] (set ARGS=%LOCALARGS%) else (set ARGS=%*)
 %~dp0CatGT %ARGS%
 
