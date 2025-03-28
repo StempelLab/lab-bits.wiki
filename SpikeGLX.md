@@ -64,8 +64,7 @@ set LOCALARGS=-supercat=  followed by the recordings in order {folder1,catgt_rec
 
 example:
 
-set LOCALARGS=-supercat={A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241202_0_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241203_0_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241203_1_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241205_0_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241206_0_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241209_0_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241210_0_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241210_1_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241211_0_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241212_0_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241213_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241213_1_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241215_0_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241216_0_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241219_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241219_1_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241220_0_g0} ^
--prb_fld -zerofillmax=0 ^
+set LOCALARGS=-supercat={A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241202_0_g0}A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241203_0_g0}A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241203_1_g0}{A:\project_hierarchy\data\np2\afm17365\supercat,catgt_afm17365_241205_0_g0}-prb_fld -zerofillmax=0 ^
 -out_prb_fld ^
 -ap -lf -ni -prb=0 ^
 -dest=A:\project_hierarchy\data\np2\afm17365\supercat\concat
