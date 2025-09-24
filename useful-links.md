@@ -1,7 +1,7 @@
 ## scientific programming best practices:
-https://edeno.github.io/Better-Science-Code/#/
-https://cbmm.mit.edu/video/better-science-code-4343
-https://github.com/edeno/Better-Science-Code
+- https://edeno.github.io/Better-Science-Code/#/
+- https://cbmm.mit.edu/video/better-science-code-4343
+- https://github.com/edeno/Better-Science-Code
 
 
 
