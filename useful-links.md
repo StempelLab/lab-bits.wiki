@@ -26,3 +26,5 @@
 
 - Phy curation: https://www.youtube.com/watch?v=N7AsWVk5JVk , 
 https://www.youtube.com/watch?v=czdwIr-v5Yc 
+
+https://github.com/jiumao2/PhyWaveformPlugin
