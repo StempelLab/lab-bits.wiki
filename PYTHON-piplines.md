@@ -5,21 +5,33 @@ https://github.com/StempelLab/autosleap
 
 # Project_hierarchy
 https://github.com/StempelLab/Project_hierarchy
+ 
+ 
+ 
+ 
+ 
+# SLEAP corrupted project recovery
 
-# SLEAP corrupted project recovery script
+## Diagnose the issue
+ 
+sleap-inspect project_name.slp
+
+## Run deduplication script
+python deduplicate_sleap.py
+## deduplicate_sleap.py:
 import sleap
 from collections import defaultdict
 import os
 
 labels = sleap.Labels.load_file("project_name.slp")
 
-## Group videos by basename to find duplicates
+### Group videos by basename to find duplicates
 video_groups = defaultdict(list)
 for video in labels.videos:
     basename = os.path.basename(video.filename)
     video_groups[basename].append(video)
 
-## Keep video with most user-labeled frames, remove others
+### Keep video with most user-labeled frames, remove others
 videos_to_remove = []
 for basename, vids in video_groups.items():
     if len(vids) > 1:
@@ -32,11 +44,11 @@ for basename, vids in video_groups.items():
         sorted_vids = sorted(vids, key=sort_key)
         videos_to_remove.extend(sorted_vids[1:])  # Remove all but first
 
-## Remove frames associated with duplicate videos
+### Remove frames associated with duplicate videos
 labels.labeled_frames = [lf for lf in labels.labeled_frames 
                          if lf.video not in videos_to_remove]
 
-## Rebuild video list from remaining frames
+### Rebuild video list from remaining frames
 used_videos = set(lf.video for lf in labels.labeled_frames)
 labels.videos = list(used_videos)
 
