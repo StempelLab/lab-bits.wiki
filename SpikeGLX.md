@@ -57,6 +57,9 @@ you can now run the runit.bat file
 
 ## it could be that MPI IT management blocks catGT because it's an .exe file.
 in that case:
+move it into C:\ProgramData
+
+## if catgt can't find the file on GPFS:
 open a command line (type in cmd in search bar) as administrator using your super user credentials.
 type: net use A: \\gpfs.corp.brain.mpg.de\stem\data
 type in your regular user name with MPIBR prefix: e.g. MPIBR\weisss
