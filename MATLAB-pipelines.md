@@ -1,3 +1,4 @@
 To DO
 
-catGT tips and tricks
+# ironclust refactored:
+https://github.com/StempelLab/ironclust_but_faster
