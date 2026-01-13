@@ -5,7 +5,8 @@ https://github.com/StempelLab/autosleap
 
 # Project_hierarchy
 https://github.com/StempelLab/Project_hierarchy
- 
+## check histology alignment and create ironclust probe file, based on .bin file path in paths .csv file:
+[check_probe_histology.py](https://github.com/StempelLab/Project_hierarchy/commit/55ad57b849b66789064bdf24d257cbde128d5960#diff-1927f7cfb9571fc20b0055f21c795797d2e8de90110623596f058c05c12358c0)
  
  
  
