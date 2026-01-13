@@ -1,4 +1,2 @@
-To DO
-
-# ironclust refactored:
+# Ironclust refactored:
 https://github.com/StempelLab/ironclust_but_faster
