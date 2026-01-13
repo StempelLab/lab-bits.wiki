@@ -13,9 +13,16 @@ download the latest versions: https://billkarsh.github.io/SpikeGLX/
 
 ## troubleshooting: 
 https://billkarsh.github.io/SpikeGLX/#how-to-videos
+https://billkarsh.github.io/SpikeGLX/Sgl_help/SpikeGLX_FAQ.html
+https://billkarsh.github.io/SpikeGLX/Sgl_help/UserManual.html
+https://billkarsh.github.io/SpikeGLX/Support/UCL-Course-BillKarsh-2025.html
+### 99% of issues are related to bad ground / soldering. learn how to solder:
+https://billkarsh.github.io/SpikeGLX/help/solder/solder/
+### check your wiring:
+https://billkarsh.github.io/SpikeGLX/help/Ref_gnd/
 
-If you still encouter problems: report them to the devs on the slack channel: 
-https://app.slack.com/workspace-signin?redir=%2Fgantry%2Fauth%3Fapp%3Dclient%26lc%3D1731577317%26return_to%3D%252Fclient%252FT93QUDDCM%26teams%3D
+If you still encouter problems: report them to the devs on the discord channel: 
+https://discord.com/invite/jmnneS85CY
 
 tag Bill Karsh or Jennifer Colonell
 
@@ -23,6 +30,7 @@ tag Bill Karsh or Jennifer Colonell
 
 # catGT - preprocessing
 download latest version from https://billkarsh.github.io/SpikeGLX/#catgt
+read the readme: https://billkarsh.github.io/SpikeGLX/CatGT_help/CatGT_ReadMe.html
 edit the runit.bat file:
 
 ## example 
