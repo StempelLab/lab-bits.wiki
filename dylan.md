@@ -5,4 +5,4 @@ https://github.com/StempelLab/Project_hierarchy/tree/main/Analysis/PopulationMet
 Hello! This is just a test!
 
 
-[Try this](dylan/try_page.md)
+[Try this](try_page.md)
