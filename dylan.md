@@ -4,4 +4,4 @@ https://github.com/StempelLab/Project_hierarchy/tree/main/Analysis/PopulationMet
 
 Hello! This is just a test!
 
-[Try this](dylan-99-test-page.md)
+[Try this](dylan-99-test-page)
