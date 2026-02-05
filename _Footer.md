@@ -1,2 +1,1 @@
-feel free to add pages for stuff you know works (but probably who ever will come to the lab after you've gone won't)
-
+Hello! This is just a test!
