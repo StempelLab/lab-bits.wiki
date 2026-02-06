@@ -26,7 +26,7 @@
 path_project=/gpfs/stem/data/project_hierarchy/code/cluster_uvs/Project_hierarchy_stem
 script_to_run=${path_project}/preprocessing/preprocess_all_CLI.py
 
-# ---------- Threading hygiene ----------
+---------- Threading hygiene ----------
 export OMP_NUM_THREADS=1
 export MKL_NUM_THREADS=1
 export OPENBLAS_NUM_THREADS=1
@@ -34,7 +34,7 @@ export NUMEXPR_NUM_THREADS=1
 
 
 if using UV:
-# ---------- uv setup ----------
+ ---------- uv setup ----------
 export PATH="$HOME/.local/bin:$PATH"
 export UV_CACHE_DIR="/gpfs/stem/data/project_hierarchy/code/cluster_uvs/.uv_cache"
 export PREPROCESS_PATH="/gpfs/stem/data/project_hierarchy/code/cluster_uvs/Project_hierarchy_stem/preprocessing"
@@ -45,7 +45,7 @@ echo "Installing movement..."
 
 uv sync --no-install-project
 
-# ---------- Run script ----------
+ ---------- Run script ----------
 echo "=============================================="
 echo "Running: ${script_to_run}"
 echo "Start time: $(date)"
@@ -56,8 +56,8 @@ echo "=============================================="
 
 
 
-# Build the command with arguments
-# Note: -f (log-folder) uses cross-platform default from script if not specified
+Build the command with arguments
+Note: -f (log-folder) uses cross-platform default from script if not specified
 .venv/bin/python "${script_to_run}"
 
 exit_code=${PIPESTATUS[0]}
