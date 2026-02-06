@@ -68,4 +68,4 @@ echo "Exit code: ${exit_code}"
 - check only your user's jobs: watch -n 1 'squeue -u $USER -t RUNNING,PENDING'
 - check GPU model on each machine: sinfo -o "%N %G %T %m %C"
 
-
+# monitoring with wanddb
