@@ -45,21 +45,21 @@ echo "Installing movement..."
 
 uv sync --no-install-project
 
-echo "=============================================="
+
 echo "Running: ${script_to_run}"
 echo "Start time: $(date)"
-echo "=============================================="
+
 LOG_FILE="local_outputs_logs/error_log_${SLURM_JOB_ID}.txt"
 
 .venv/bin/python "${script_to_run}"
 
 exit_code=${PIPESTATUS[0]}
 
-# ---------- Log results ----------
-echo "=============================================="
+
+
 echo "Job finished: $(date)"
 echo "Exit code: ${exit_code}"
-echo "=============================================="
+
 
 
 # checking queue
