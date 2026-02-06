@@ -33,8 +33,8 @@ export OPENBLAS_NUM_THREADS=1
 export NUMEXPR_NUM_THREADS=1
 
 
-if using UV:
- ---------- uv setup ----------
+###if using UV:
+
 export PATH="$HOME/.local/bin:$PATH"
 export UV_CACHE_DIR="/gpfs/stem/data/project_hierarchy/code/cluster_uvs/.uv_cache"
 export PREPROCESS_PATH="/gpfs/stem/data/project_hierarchy/code/cluster_uvs/Project_hierarchy_stem/preprocessing"
@@ -45,19 +45,12 @@ echo "Installing movement..."
 
 uv sync --no-install-project
 
- ---------- Run script ----------
 echo "=============================================="
 echo "Running: ${script_to_run}"
 echo "Start time: $(date)"
 echo "=============================================="
-# Run the script and capture output
-  LOG_FILE="local_outputs_logs/error_log_${SLURM_JOB_ID}.txt"
+LOG_FILE="local_outputs_logs/error_log_${SLURM_JOB_ID}.txt"
 
-
-
-
-Build the command with arguments
-Note: -f (log-folder) uses cross-platform default from script if not specified
 .venv/bin/python "${script_to_run}"
 
 exit_code=${PIPESTATUS[0]}
