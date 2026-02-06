@@ -26,7 +26,7 @@
 path_project=/gpfs/stem/data/project_hierarchy/code/cluster_uvs/Project_hierarchy_stem
 script_to_run=${path_project}/preprocessing/preprocess_all_CLI.py
 
----------- Threading hygiene ----------
+
 export OMP_NUM_THREADS=1
 export MKL_NUM_THREADS=1
 export OPENBLAS_NUM_THREADS=1
